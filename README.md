@@ -1,2 +1,2 @@
-# devils_plan_games
-devils-plan-games
+# clear_game
+clear_game
